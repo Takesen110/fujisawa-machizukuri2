@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "name": "05_09_片瀬・江の島エリア観光拠点整備",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_09",
+        "name": "片瀬・江の島エリア観光拠点整備",
+        "category": "観光・交流",
+        "master_plan_project": "5. 首都圏のレクリエーションゾーンとしての湘南・藤沢の環境保全と観光・交流機能の活用・充実",
+        "description": "都市拠点E「広域海洋リゾート・レクリエーション拠点」。片瀬・江の島の観光交流機能の充実と、日常の住民の暮らしが息づき共存する地区づくり",
+        "status": "継続推進",
+        "timeline": "継続",
+        "confidence": "mapion",
+        "marker-color": "#00897B",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.482885,
+          35.309314
+        ]
+      }
+    }
+  ]
+}

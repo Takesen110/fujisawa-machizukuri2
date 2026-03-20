@@ -1,0 +1,1687 @@
+[
+  {
+    "id": "document",
+    "name": "藤沢市基盤情報",
+    "version": "1.0"
+  },
+  {
+    "id": "landmark_0_billboard",
+    "name": "藤沢駅",
+    "position": {
+      "cartographicDegrees": [
+        139.487434,
+        35.338639,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDA2NkZGIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwNjZGRiI+6aeFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_0_label",
+    "name": "藤沢駅_label",
+    "position": {
+      "cartographicDegrees": [
+        139.4528,
+        35.3295,
+        0
+      ]
+    },
+    "label": {
+      "text": "藤沢駅",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_1_billboard",
+    "name": "辻堂駅",
+    "position": {
+      "cartographicDegrees": [
+        139.446076,
+        35.336902,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDA2NkZGIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwNjZGRiI+6aeFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_1_label",
+    "name": "辻堂駅_label",
+    "position": {
+      "cartographicDegrees": [
+        139.3485,
+        35.339,
+        0
+      ]
+    },
+    "label": {
+      "text": "辻堂駅",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_2_billboard",
+    "name": "湘南台駅",
+    "position": {
+      "cartographicDegrees": [
+        139.4683,
+        35.3967,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDA2NkZGIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwNjZGRiI+6aeFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_2_label",
+    "name": "湘南台駅_label",
+    "position": {
+      "cartographicDegrees": [
+        139.4203,
+        35.4,
+        0
+      ]
+    },
+    "label": {
+      "text": "湘南台駅",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_3_billboard",
+    "name": "善行駅",
+    "position": {
+      "cartographicDegrees": [
+        139.473253,
+        35.362586,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDA2NkZGIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwNjZGRiI+6aeFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_3_label",
+    "name": "善行駅_label",
+    "position": {
+      "cartographicDegrees": [
+        139.4205,
+        35.3715,
+        0
+      ]
+    },
+    "label": {
+      "text": "善行駅",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_4_billboard",
+    "name": "六会日大前駅",
+    "position": {
+      "cartographicDegrees": [
+        139.470797,
+        35.383616,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDA2NkZGIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwNjZGRiI+6aeFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_4_label",
+    "name": "六会日大前駅_label",
+    "position": {
+      "cartographicDegrees": [
+        139.4335,
+        35.384,
+        0
+      ]
+    },
+    "label": {
+      "text": "六会日大前駅",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_5_billboard",
+    "name": "長後駅",
+    "position": {
+      "cartographicDegrees": [
+        139.465402,
+        35.412435,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDA2NkZGIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwNjZGRiI+6aeFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_5_label",
+    "name": "長後駅_label",
+    "position": {
+      "cartographicDegrees": [
+        139.451,
+        35.395,
+        0
+      ]
+    },
+    "label": {
+      "text": "長後駅",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_6_billboard",
+    "name": "鵠沼海岸駅",
+    "position": {
+      "cartographicDegrees": [
+        139.47115,
+        35.320915,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDA2NkZGIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwNjZGRiI+6aeFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_6_label",
+    "name": "鵠沼海岸駅_label",
+    "position": {
+      "cartographicDegrees": [
+        139.4815,
+        35.323,
+        0
+      ]
+    },
+    "label": {
+      "text": "鵠沼海岸駅",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_7_billboard",
+    "name": "片瀬江ノ島駅",
+    "position": {
+      "cartographicDegrees": [
+        139.482885,
+        35.309314,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDA2NkZGIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwNjZGRiI+6aeFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_7_label",
+    "name": "片瀬江ノ島駅_label",
+    "position": {
+      "cartographicDegrees": [
+        139.4918,
+        35.2995,
+        0
+      ]
+    },
+    "label": {
+      "text": "片瀬江ノ島駅",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_8_billboard",
+    "name": "江ノ島駅",
+    "position": {
+      "cartographicDegrees": [
+        139.487651,
+        35.311033,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDA2NkZGIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwNjZGRiI+6aeFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_8_label",
+    "name": "江ノ島駅_label",
+    "position": {
+      "cartographicDegrees": [
+        139.4897,
+        35.2978,
+        0
+      ]
+    },
+    "label": {
+      "text": "江ノ島駅",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_9_billboard",
+    "name": "本鵠沼駅",
+    "position": {
+      "cartographicDegrees": [
+        139.475363,
+        35.331078,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDA2NkZGIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwNjZGRiI+6aeFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_9_label",
+    "name": "本鵠沼駅_label",
+    "position": {
+      "cartographicDegrees": [
+        139.478,
+        35.3105,
+        0
+      ]
+    },
+    "label": {
+      "text": "本鵠沼駅",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_10_billboard",
+    "name": "藤沢本町駅",
+    "position": {
+      "cartographicDegrees": [
+        139.476248,
+        35.348023,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDA2NkZGIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwNjZGRiI+6aeFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_10_label",
+    "name": "藤沢本町駅_label",
+    "position": {
+      "cartographicDegrees": [
+        139.4628,
+        35.3475,
+        0
+      ]
+    },
+    "label": {
+      "text": "藤沢本町駅",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_11_billboard",
+    "name": "湘南モノレール 湘南江の島駅",
+    "position": {
+      "cartographicDegrees": [
+        139.487763,
+        35.311806,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDA2NkZGIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwNjZGRiI+6aeFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_11_label",
+    "name": "湘南モノレール 湘南江の島駅_label",
+    "position": {
+      "cartographicDegrees": [
+        139.4888,
+        35.295,
+        0
+      ]
+    },
+    "label": {
+      "text": "湘南モノレール 湘南江の島駅",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_12_billboard",
+    "name": "綾瀬スマートインターチェンジ",
+    "position": {
+      "cartographicDegrees": [
+        139.417985,
+        35.447385,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjRkY5OTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI0ZGOTkwMCI+SUM8L3RleHQ+Cjwvc3ZnPg==",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_12_label",
+    "name": "綾瀬スマートインターチェンジ_label",
+    "position": {
+      "cartographicDegrees": [
+        139.36,
+        35.37,
+        0
+      ]
+    },
+    "label": {
+      "text": "綾瀬スマートインターチェンジ",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_13_billboard",
+    "name": "藤沢IC",
+    "position": {
+      "cartographicDegrees": [
+        139.448238,
+        35.347694,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjRkY5OTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI0ZGOTkwMCI+SUM8L3RleHQ+Cjwvc3ZnPg==",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_13_label",
+    "name": "藤沢IC_label",
+    "position": {
+      "cartographicDegrees": [
+        139.352,
+        35.34,
+        0
+      ]
+    },
+    "label": {
+      "text": "藤沢IC",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_14_billboard",
+    "name": "藤沢市役所",
+    "position": {
+      "cartographicDegrees": [
+        139.491126,
+        35.338929,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjRkYwMDAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI0ZGMDAwMCI+4piFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_14_label",
+    "name": "藤沢市役所_label",
+    "position": {
+      "cartographicDegrees": [
+        null,
+        null,
+        0
+      ]
+    },
+    "label": {
+      "text": "藤沢市役所",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_15_billboard",
+    "name": "村岡新駅周辺",
+    "position": {
+      "cartographicDegrees": [
+        139.355,
+        35.342,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjRkYwMDAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI0ZGMDAwMCI+4piFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_15_label",
+    "name": "村岡新駅周辺_label",
+    "position": {
+      "cartographicDegrees": [
+        139.355,
+        35.342,
+        0
+      ]
+    },
+    "label": {
+      "text": "村岡新駅周辺",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_16_billboard",
+    "name": "健康と文化の森",
+    "position": {
+      "cartographicDegrees": [
+        139.427,
+        35.388,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjRkYwMDAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iI0ZGMDAwMCI+4piFPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_16_label",
+    "name": "健康と文化の森_label",
+    "position": {
+      "cartographicDegrees": [
+        139.427,
+        35.388,
+        0
+      ]
+    },
+    "label": {
+      "text": "健康と文化の森",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_17_billboard",
+    "name": "片瀬市民センター",
+    "position": {
+      "cartographicDegrees": [
+        139.4905,
+        35.301,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDBBQTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwQUEwMCI+5YWsPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_17_label",
+    "name": "片瀬市民センター_label",
+    "position": {
+      "cartographicDegrees": [
+        139.4905,
+        35.301,
+        0
+      ]
+    },
+    "label": {
+      "text": "片瀬市民センター",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_18_billboard",
+    "name": "鵠沼市民センター",
+    "position": {
+      "cartographicDegrees": [
+        139.484,
+        35.315,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDBBQTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwQUEwMCI+5YWsPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_18_label",
+    "name": "鵠沼市民センター_label",
+    "position": {
+      "cartographicDegrees": [
+        139.484,
+        35.315,
+        0
+      ]
+    },
+    "label": {
+      "text": "鵠沼市民センター",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_19_billboard",
+    "name": "辻堂市民センター",
+    "position": {
+      "cartographicDegrees": [
+        139.3545,
+        35.341,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDBBQTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwQUEwMCI+5YWsPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_19_label",
+    "name": "辻堂市民センター_label",
+    "position": {
+      "cartographicDegrees": [
+        139.3545,
+        35.341,
+        0
+      ]
+    },
+    "label": {
+      "text": "辻堂市民センター",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_20_billboard",
+    "name": "村岡公民館",
+    "position": {
+      "cartographicDegrees": [
+        139.362,
+        35.347,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDBBQTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwQUEwMCI+5YWsPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_20_label",
+    "name": "村岡公民館_label",
+    "position": {
+      "cartographicDegrees": [
+        139.362,
+        35.347,
+        0
+      ]
+    },
+    "label": {
+      "text": "村岡公民館",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_21_billboard",
+    "name": "藤沢公民館",
+    "position": {
+      "cartographicDegrees": [
+        139.452,
+        35.332,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDBBQTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwQUEwMCI+5YWsPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_21_label",
+    "name": "藤沢公民館_label",
+    "position": {
+      "cartographicDegrees": [
+        139.452,
+        35.332,
+        0
+      ]
+    },
+    "label": {
+      "text": "藤沢公民館",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_22_billboard",
+    "name": "明治市民センター",
+    "position": {
+      "cartographicDegrees": [
+        139.438,
+        35.358,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDBBQTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwQUEwMCI+5YWsPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_22_label",
+    "name": "明治市民センター_label",
+    "position": {
+      "cartographicDegrees": [
+        139.438,
+        35.358,
+        0
+      ]
+    },
+    "label": {
+      "text": "明治市民センター",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_23_billboard",
+    "name": "湘南大庭市民センター",
+    "position": {
+      "cartographicDegrees": [
+        139.428,
+        35.392,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDBBQTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwQUEwMCI+5YWsPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_23_label",
+    "name": "湘南大庭市民センター_label",
+    "position": {
+      "cartographicDegrees": [
+        139.428,
+        35.392,
+        0
+      ]
+    },
+    "label": {
+      "text": "湘南大庭市民センター",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_24_billboard",
+    "name": "善行市民センター",
+    "position": {
+      "cartographicDegrees": [
+        139.421,
+        35.372,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDBBQTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwQUEwMCI+5YWsPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_24_label",
+    "name": "善行市民センター_label",
+    "position": {
+      "cartographicDegrees": [
+        139.421,
+        35.372,
+        0
+      ]
+    },
+    "label": {
+      "text": "善行市民センター",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_25_billboard",
+    "name": "六会市民センター",
+    "position": {
+      "cartographicDegrees": [
+        139.434,
+        35.385,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDBBQTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwQUEwMCI+5YWsPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_25_label",
+    "name": "六会市民センター_label",
+    "position": {
+      "cartographicDegrees": [
+        139.434,
+        35.385,
+        0
+      ]
+    },
+    "label": {
+      "text": "六会市民センター",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_26_billboard",
+    "name": "湘南台市民センター",
+    "position": {
+      "cartographicDegrees": [
+        139.42,
+        35.401,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDBBQTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwQUEwMCI+5YWsPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_26_label",
+    "name": "湘南台市民センター_label",
+    "position": {
+      "cartographicDegrees": [
+        139.42,
+        35.401,
+        0
+      ]
+    },
+    "label": {
+      "text": "湘南台市民センター",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_27_billboard",
+    "name": "長後市民センター",
+    "position": {
+      "cartographicDegrees": [
+        139.452,
+        35.396,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDBBQTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwQUEwMCI+5YWsPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_27_label",
+    "name": "長後市民センター_label",
+    "position": {
+      "cartographicDegrees": [
+        139.452,
+        35.396,
+        0
+      ]
+    },
+    "label": {
+      "text": "長後市民センター",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_28_billboard",
+    "name": "遠藤市民センター",
+    "position": {
+      "cartographicDegrees": [
+        139.468,
+        35.414,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDBBQTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwQUEwMCI+5YWsPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_28_label",
+    "name": "遠藤市民センター_label",
+    "position": {
+      "cartographicDegrees": [
+        139.468,
+        35.414,
+        0
+      ]
+    },
+    "label": {
+      "text": "遠藤市民センター",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_29_billboard",
+    "name": "御所見市民センター",
+    "position": {
+      "cartographicDegrees": [
+        139.395,
+        35.418,
+        0
+      ]
+    },
+    "billboard": {
+      "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzNiIgaGVpZ2h0PSI0OCI+CiAgPHBhdGggZD0iTTE4IDBDOCAwIDAgOCAwIDE4YzAgMTMgMTggMzAgMTggMzBzMTgtMTcgMTgtMzBDMzYgOCAyOCAwIDE4IDB6IiBmaWxsPSIjMDBBQTAwIi8+CiAgPGNpcmNsZSBjeD0iMTgiIGN5PSIxNiIgcj0iMTAiIGZpbGw9IndoaXRlIi8+CiAgPHRleHQgeD0iMTgiIHk9IjIxIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LXNpemU9IjEyIiBmb250LXdlaWdodD0iYm9sZCIgZmlsbD0iIzAwQUEwMCI+5YWsPC90ZXh0Pgo8L3N2Zz4=",
+      "verticalOrigin": "BOTTOM",
+      "heightReference": "CLAMP_TO_GROUND",
+      "disableDepthTestDistance": 5000000
+    }
+  },
+  {
+    "id": "landmark_29_label",
+    "name": "御所見市民センター_label",
+    "position": {
+      "cartographicDegrees": [
+        139.395,
+        35.418,
+        0
+      ]
+    },
+    "label": {
+      "text": "御所見市民センター",
+      "font": "13pt sans-serif",
+      "heightReference": "CLAMP_TO_GROUND",
+      "pixelOffset": {
+        "cartesian2": [
+          0,
+          -40
+        ]
+      },
+      "fillColor": {
+        "rgba": [
+          255,
+          255,
+          255,
+          255
+        ]
+      },
+      "outlineColor": {
+        "rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "disableDepthTestDistance": 5000000
+    }
+  }
+]

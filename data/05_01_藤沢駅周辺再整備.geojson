@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "name": "05_01_藤沢駅周辺再整備",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_01",
+        "name": "藤沢駅周辺再整備",
+        "category": "都心部再活性化",
+        "master_plan_project": "1. 藤沢都心部の再活性化",
+        "description": "藤沢駅周辺の南北一体となった再活性化。駅・デッキ・駅前街区の回遊ネットワーク動線の形成、南北自由通路・駅前広場・デッキ整備等を一体的かつ戦略的に展開",
+        "status": "進行中",
+        "timeline": "短期〜中期",
+        "confidence": "mapion",
+        "marker-color": "#E53935",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.487434,
+          35.338639
+        ]
+      }
+    }
+  ]
+}

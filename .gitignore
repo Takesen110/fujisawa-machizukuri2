@@ -1,0 +1,18 @@
+# Large files
+pdf/
+images/maps/*.png
+data/*.shp
+data/*.dbf
+data/*.shx
+data/*.prj
+data/*.zip
+screencapture/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor
+*.swp
+*.swo
+*~

@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "name": "05_04_健康と文化の森整備",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_04",
+        "name": "健康と文化の森整備",
+        "category": "西北部地域整備",
+        "master_plan_project": "2. 西北部地域総合整備",
+        "description": "都市拠点D「学術文化新産業拠点」。慶應SFC付近にいずみ野線B駅を想定。2024年3月に市街化区域編入・土地区画整理組合設立。産学公連携による学術・研究・文化・交流機能を配置",
+        "status": "事業中（区画整理組合設立済）",
+        "timeline": "2024年〜",
+        "confidence": "estimated",
+        "marker-color": "#43A047",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.427,
+          35.388
+        ]
+      }
+    }
+  ]
+}

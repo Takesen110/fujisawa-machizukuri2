@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "name": "05_03_湘南C-X（辻堂駅周辺）",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_03",
+        "name": "湘南C-X（辻堂駅周辺）",
+        "category": "都市拠点整備",
+        "master_plan_project": "2. 活力を生み出す都市づくり",
+        "description": "辻堂駅北口の関東特殊製鋼工場跡地約25haを活用した再開発。テラスモール湘南等の商業施設、研究開発施設、病院、集合住宅等を整備。UR都市機構が事業主体",
+        "status": "概成（一部継続中）",
+        "timeline": "概成済・南口再開発継続",
+        "confidence": "mapion",
+        "marker-color": "#FB8C00",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.446235,
+          35.33876
+        ]
+      }
+    }
+  ]
+}

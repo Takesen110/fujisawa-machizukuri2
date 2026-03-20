@@ -1,0 +1,115 @@
+/* ============================================================
+   torinome Index テーマ設定
+
+   自治体ごとにこのファイルだけ差し替えればカラーテーマが変わる。
+   style.css（コンポーネント定義）は共通で使い回す。
+
+   使い方:
+   <link rel="stylesheet" href="theme.css">  ← 先に読み込む
+   <link rel="stylesheet" href="style.css">   ← 後に読み込む
+   ============================================================ */
+
+/* --- 藤沢市テーマ（湘南ブルー） --- */
+:root {
+  /* メインカラー: ヘッダー、見出し、ボタン、ナビなどに使用 */
+  --primary: #0277BD;
+  --primary-light: #039BE5;
+  --primary-dark: #01579B;
+
+  /* アクセントカラー: 装飾線、ホバー効果、グラデーション終点に使用 */
+  --accent: #00BCD4;
+  --accent-light: #4DD0E1;
+
+  /* 背景・カード */
+  --bg: #F5F8FA;
+  --card-bg: #ffffff;
+
+  /* テキスト */
+  --text: #263238;
+  --text-sub: #546E7A;
+
+  /* ボーダー・区切り線 */
+  --border: #E0E7EC;
+}
+
+
+/* ============================================================
+   以下はテーマプリセット集（コメントアウト）。
+   使いたいテーマの :root ブロックのコメントを外し、
+   上の :root ブロックをコメントアウトすれば切り替わる。
+   ============================================================ */
+
+/* --- 狭山市テーマ（狭山グリーン） ---
+:root {
+  --primary: #2E7D32;
+  --primary-light: #43A047;
+  --primary-dark: #1B5E20;
+  --accent: #66BB6A;
+  --accent-light: #81C784;
+  --bg: #F1F8E9;
+  --card-bg: #ffffff;
+  --text: #1B5E20;
+  --text-sub: #4E6E50;
+  --border: #C8E6C9;
+}
+*/
+
+/* --- 八王子市テーマ（高尾パープル） ---
+:root {
+  --primary: #5E35B1;
+  --primary-light: #7E57C2;
+  --primary-dark: #4527A0;
+  --accent: #AB47BC;
+  --accent-light: #CE93D8;
+  --bg: #F3E5F5;
+  --card-bg: #ffffff;
+  --text: #311B92;
+  --text-sub: #6A5B7B;
+  --border: #E1BEE7;
+}
+*/
+
+/* --- 鎌倉市テーマ（古都レッド） ---
+:root {
+  --primary: #C62828;
+  --primary-light: #E53935;
+  --primary-dark: #B71C1C;
+  --accent: #FF8F00;
+  --accent-light: #FFB300;
+  --bg: #FFF8E1;
+  --card-bg: #ffffff;
+  --text: #3E2723;
+  --text-sub: #6D4C41;
+  --border: #FFCCBC;
+}
+*/
+
+/* --- 横浜市テーマ（港ネイビー） ---
+:root {
+  --primary: #1565C0;
+  --primary-light: #1E88E5;
+  --primary-dark: #0D47A1;
+  --accent: #FF6F00;
+  --accent-light: #FFA000;
+  --bg: #E3F2FD;
+  --card-bg: #ffffff;
+  --text: #0D47A1;
+  --text-sub: #546E7A;
+  --border: #BBDEFB;
+}
+*/
+
+/* --- ダークテーマ（どの自治体でも使える） ---
+:root {
+  --primary: #4FC3F7;
+  --primary-light: #81D4FA;
+  --primary-dark: #0288D1;
+  --accent: #4DD0E1;
+  --accent-light: #80DEEA;
+  --bg: #1a1a2e;
+  --card-bg: #16213e;
+  --text: #e0e0e0;
+  --text-sub: #aaaaaa;
+  --border: #2a2a4a;
+}
+*/

@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "name": "05_06_相鉄いずみ野線延伸",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_06",
+        "name": "相鉄いずみ野線延伸",
+        "category": "広域交通整備",
+        "master_plan_project": "4. 広域交通体系の整備",
+        "description": "湘南台駅から慶應SFC付近まで約4.4km延伸。A駅（秋葉台公園北東）とB駅（慶應SFC付近）を想定。相鉄線直通で新宿・渋谷・新横浜へアクセス向上",
+        "status": "構想・検討段階",
+        "timeline": "長期",
+        "confidence": "estimated",
+        "marker-color": "#5E35B1",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.45,
+          35.393
+        ]
+      }
+    }
+  ]
+}

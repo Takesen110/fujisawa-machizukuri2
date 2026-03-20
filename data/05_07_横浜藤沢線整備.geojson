@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "name": "05_07_横浜藤沢線整備",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_07",
+        "name": "横浜藤沢線整備",
+        "category": "広域交通整備",
+        "master_plan_project": "4. 広域交通体系の整備",
+        "description": "横浜市と藤沢市を結ぶ広域幹線道路の整備促進。ラダー型交通軸の南北方向の骨格を形成",
+        "status": "整備促進中",
+        "timeline": "中期〜長期",
+        "confidence": "estimated",
+        "marker-color": "#039BE5",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.465,
+          35.4
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "name": "05_02_村岡新駅（仮称）整備",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_02",
+        "name": "村岡新駅（仮称）整備",
+        "category": "広域交通・新拠点",
+        "master_plan_project": "4. 広域交通体系の整備",
+        "description": "JR東海道線 大船〜藤沢間に設置される新駅（湘南貨物駅跡地）。鎌倉市深沢地区と一体的な拠点形成。2025年1月着工、2032年頃開業予定",
+        "status": "着工済（2025年1月）",
+        "timeline": "2032年頃開業",
+        "confidence": "estimated",
+        "marker-color": "#1565C0",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.507,
+          35.343
+        ]
+      }
+    }
+  ]
+}

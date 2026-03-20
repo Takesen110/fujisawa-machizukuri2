@@ -1,0 +1,236 @@
+{
+  "type": "FeatureCollection",
+  "name": "05_藤沢市_主要事業",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_01",
+        "name": "藤沢駅周辺再整備",
+        "category": "都心部再活性化",
+        "master_plan_project": "1. 藤沢都心部の再活性化",
+        "description": "藤沢駅周辺の南北一体となった再活性化。駅・デッキ・駅前街区の回遊ネットワーク動線の形成、南北自由通路・駅前広場・デッキ整備等を一体的かつ戦略的に展開",
+        "status": "進行中",
+        "timeline": "短期〜中期",
+        "confidence": "mapion",
+        "marker-color": "#E53935",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.487434,
+          35.338639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_02",
+        "name": "村岡新駅（仮称）整備",
+        "category": "広域交通・新拠点",
+        "master_plan_project": "4. 広域交通体系の整備",
+        "description": "JR東海道線 大船〜藤沢間に設置される新駅（湘南貨物駅跡地）。鎌倉市深沢地区と一体的な拠点形成。2025年1月着工、2032年頃開業予定",
+        "status": "着工済（2025年1月）",
+        "timeline": "2032年頃開業",
+        "confidence": "estimated",
+        "marker-color": "#1565C0",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.507,
+          35.343
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_03",
+        "name": "湘南C-X（辻堂駅周辺）",
+        "category": "都市拠点整備",
+        "master_plan_project": "2. 活力を生み出す都市づくり",
+        "description": "辻堂駅北口の関東特殊製鋼工場跡地約25haを活用した再開発。テラスモール湘南等の商業施設、研究開発施設、病院、集合住宅等を整備。UR都市機構が事業主体",
+        "status": "概成（一部継続中）",
+        "timeline": "概成済・南口再開発継続",
+        "confidence": "mapion",
+        "marker-color": "#FB8C00",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.446235,
+          35.33876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_04",
+        "name": "健康と文化の森整備",
+        "category": "西北部地域整備",
+        "master_plan_project": "2. 西北部地域総合整備",
+        "description": "都市拠点D「学術文化新産業拠点」。慶應SFC付近にいずみ野線B駅を想定。2024年3月に市街化区域編入・土地区画整理組合設立。産学公連携による学術・研究・文化・交流機能を配置",
+        "status": "事業中（区画整理組合設立済）",
+        "timeline": "2024年〜",
+        "confidence": "estimated",
+        "marker-color": "#43A047",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.427,
+          35.388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_05",
+        "name": "新産業の森整備",
+        "category": "西北部地域整備",
+        "master_plan_project": "2. 西北部地域総合整備",
+        "description": "御所見地区の新たな産業集積地形成。北部地区（16.9ha+6.4ha、2013〜2015年市街化編入済）と第二地区（8.4ha、2024年市街化編入）。研究開発施設等を誘導",
+        "status": "事業中（北部地区概成・第二地区進行中）",
+        "timeline": "2013年〜",
+        "confidence": "estimated",
+        "marker-color": "#7CB342",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.432,
+          35.42
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_06",
+        "name": "相鉄いずみ野線延伸",
+        "category": "広域交通整備",
+        "master_plan_project": "4. 広域交通体系の整備",
+        "description": "湘南台駅から慶應SFC付近まで約4.4km延伸。A駅（秋葉台公園北東）とB駅（慶應SFC付近）を想定。相鉄線直通で新宿・渋谷・新横浜へアクセス向上",
+        "status": "構想・検討段階",
+        "timeline": "長期",
+        "confidence": "estimated",
+        "marker-color": "#5E35B1",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.45,
+          35.393
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_07",
+        "name": "横浜藤沢線整備",
+        "category": "広域交通整備",
+        "master_plan_project": "4. 広域交通体系の整備",
+        "description": "横浜市と藤沢市を結ぶ広域幹線道路の整備促進。ラダー型交通軸の南北方向の骨格を形成",
+        "status": "整備促進中",
+        "timeline": "中期〜長期",
+        "confidence": "estimated",
+        "marker-color": "#039BE5",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.465,
+          35.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_08",
+        "name": "湘南台駅周辺まちづくり",
+        "category": "都市拠点整備",
+        "master_plan_project": "1. 都市拠点における機能強化と活性化の促進",
+        "description": "都市拠点C「文化・交流拠点」。交通ターミナル機能や文化・交流機能を活かした質の高い都市空間形成。慶應SFCとの連携による土地区画整理事業構想が進行中",
+        "status": "構想進行中",
+        "timeline": "中期",
+        "confidence": "mapion",
+        "marker-color": "#00ACC1",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4683,
+          35.3967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_09",
+        "name": "片瀬・江の島エリア観光拠点整備",
+        "category": "観光・交流",
+        "master_plan_project": "5. 首都圏のレクリエーションゾーンとしての湘南・藤沢の環境保全と観光・交流機能の活用・充実",
+        "description": "都市拠点E「広域海洋リゾート・レクリエーション拠点」。片瀬・江の島の観光交流機能の充実と、日常の住民の暮らしが息づき共存する地区づくり",
+        "status": "継続推進",
+        "timeline": "継続",
+        "confidence": "mapion",
+        "marker-color": "#00897B",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.482885,
+          35.309314
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_10",
+        "name": "遠藤葛原線新設",
+        "category": "西北部地域整備",
+        "master_plan_project": "2. 西北部地域総合整備",
+        "description": "健康と文化の森地区と新産業の森地区を結ぶ新設道路。西北部地域の骨格的な道路ネットワークを形成",
+        "status": "一部供用開始済・継続整備中",
+        "timeline": "中期",
+        "confidence": "estimated",
+        "marker-color": "#795548",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.435,
+          35.405
+        ]
+      }
+    }
+  ]
+}

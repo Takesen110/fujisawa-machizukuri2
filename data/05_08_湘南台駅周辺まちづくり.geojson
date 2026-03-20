@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "name": "05_08_湘南台駅周辺まちづくり",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_08",
+        "name": "湘南台駅周辺まちづくり",
+        "category": "都市拠点整備",
+        "master_plan_project": "1. 都市拠点における機能強化と活性化の促進",
+        "description": "都市拠点C「文化・交流拠点」。交通ターミナル機能や文化・交流機能を活かした質の高い都市空間形成。慶應SFCとの連携による土地区画整理事業構想が進行中",
+        "status": "構想進行中",
+        "timeline": "中期",
+        "confidence": "mapion",
+        "marker-color": "#00ACC1",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4683,
+          35.3967
+        ]
+      }
+    }
+  ]
+}

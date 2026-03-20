@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "name": "05_05_新産業の森整備",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_05",
+        "name": "新産業の森整備",
+        "category": "西北部地域整備",
+        "master_plan_project": "2. 西北部地域総合整備",
+        "description": "御所見地区の新たな産業集積地形成。北部地区（16.9ha+6.4ha、2013〜2015年市街化編入済）と第二地区（8.4ha、2024年市街化編入）。研究開発施設等を誘導",
+        "status": "事業中（北部地区概成・第二地区進行中）",
+        "timeline": "2013年〜",
+        "confidence": "estimated",
+        "marker-color": "#7CB342",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.432,
+          35.42
+        ]
+      }
+    }
+  ]
+}

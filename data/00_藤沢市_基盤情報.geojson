@@ -1,0 +1,455 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.487434,
+          35.338639
+        ]
+      },
+      "properties": {
+        "name": "藤沢駅",
+        "category": "station",
+        "confidence": "mapion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.446076,
+          35.336902
+        ]
+      },
+      "properties": {
+        "name": "辻堂駅",
+        "category": "station",
+        "confidence": "mapion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4683,
+          35.3967
+        ]
+      },
+      "properties": {
+        "name": "湘南台駅",
+        "category": "station",
+        "confidence": "mapion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.473253,
+          35.362586
+        ]
+      },
+      "properties": {
+        "name": "善行駅",
+        "category": "station",
+        "confidence": "mapion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.470797,
+          35.383616
+        ]
+      },
+      "properties": {
+        "name": "六会日大前駅",
+        "category": "station",
+        "confidence": "mapion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.465402,
+          35.412435
+        ]
+      },
+      "properties": {
+        "name": "長後駅",
+        "category": "station",
+        "confidence": "mapion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.47115,
+          35.320915
+        ]
+      },
+      "properties": {
+        "name": "鵠沼海岸駅",
+        "category": "station",
+        "confidence": "mapion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.482885,
+          35.309314
+        ]
+      },
+      "properties": {
+        "name": "片瀬江ノ島駅",
+        "category": "station",
+        "confidence": "mapion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.487651,
+          35.311033
+        ]
+      },
+      "properties": {
+        "name": "江ノ島駅",
+        "category": "station",
+        "confidence": "mapion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.475363,
+          35.331078
+        ]
+      },
+      "properties": {
+        "name": "本鵠沼駅",
+        "category": "station",
+        "confidence": "mapion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.476248,
+          35.348023
+        ]
+      },
+      "properties": {
+        "name": "藤沢本町駅",
+        "category": "station",
+        "confidence": "mapion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.487763,
+          35.311806
+        ]
+      },
+      "properties": {
+        "name": "湘南モノレール 湘南江の島駅",
+        "category": "station",
+        "confidence": "mapion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.417985,
+          35.447385
+        ]
+      },
+      "properties": {
+        "name": "綾瀬スマートインターチェンジ",
+        "category": "ic",
+        "confidence": "mapion"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.448238,
+          35.347694
+        ]
+      },
+      "properties": {
+        "name": "藤沢IC",
+        "category": "ic",
+        "confidence": "web_search"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.491126,
+          35.338929
+        ]
+      },
+      "properties": {
+        "name": "藤沢市役所",
+        "category": "hub",
+        "confidence": "web_search"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.355,
+          35.342
+        ]
+      },
+      "properties": {
+        "name": "村岡新駅周辺",
+        "category": "hub",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.427,
+          35.388
+        ]
+      },
+      "properties": {
+        "name": "健康と文化の森",
+        "category": "hub",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.4905,
+          35.301
+        ]
+      },
+      "properties": {
+        "name": "片瀬市民センター",
+        "category": "community_center",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.484,
+          35.315
+        ]
+      },
+      "properties": {
+        "name": "鵠沼市民センター",
+        "category": "community_center",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.3545,
+          35.341
+        ]
+      },
+      "properties": {
+        "name": "辻堂市民センター",
+        "category": "community_center",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.362,
+          35.347
+        ]
+      },
+      "properties": {
+        "name": "村岡公民館",
+        "category": "community_center",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.452,
+          35.332
+        ]
+      },
+      "properties": {
+        "name": "藤沢公民館",
+        "category": "community_center",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.438,
+          35.358
+        ]
+      },
+      "properties": {
+        "name": "明治市民センター",
+        "category": "community_center",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.428,
+          35.392
+        ]
+      },
+      "properties": {
+        "name": "湘南大庭市民センター",
+        "category": "community_center",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.421,
+          35.372
+        ]
+      },
+      "properties": {
+        "name": "善行市民センター",
+        "category": "community_center",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.434,
+          35.385
+        ]
+      },
+      "properties": {
+        "name": "六会市民センター",
+        "category": "community_center",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.42,
+          35.401
+        ]
+      },
+      "properties": {
+        "name": "湘南台市民センター",
+        "category": "community_center",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.452,
+          35.396
+        ]
+      },
+      "properties": {
+        "name": "長後市民センター",
+        "category": "community_center",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.468,
+          35.414
+        ]
+      },
+      "properties": {
+        "name": "遠藤市民センター",
+        "category": "community_center",
+        "confidence": "estimated"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.395,
+          35.418
+        ]
+      },
+      "properties": {
+        "name": "御所見市民センター",
+        "category": "community_center",
+        "confidence": "estimated"
+      }
+    }
+  ]
+}

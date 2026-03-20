@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "name": "05_10_遠藤葛原線新設",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "05_10",
+        "name": "遠藤葛原線新設",
+        "category": "西北部地域整備",
+        "master_plan_project": "2. 西北部地域総合整備",
+        "description": "健康と文化の森地区と新産業の森地区を結ぶ新設道路。西北部地域の骨格的な道路ネットワークを形成",
+        "status": "一部供用開始済・継続整備中",
+        "timeline": "中期",
+        "confidence": "estimated",
+        "marker-color": "#795548",
+        "marker-symbol": "star",
+        "marker-size": "large"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          139.435,
+          35.405
+        ]
+      }
+    }
+  ]
+}
